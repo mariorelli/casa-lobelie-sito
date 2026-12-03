@@ -283,7 +283,7 @@
   @media (min-width:901px){
     /* Editorial, art-directed rhythm: a large protagonist tile, two tall
        portrait beats and one full-width scenographic break, all keyed to
-       tile position so the 14 photos/order never change. grid-auto-flow:
+       tile position so the first 14 photos' order never changes (3 more were appended after them). grid-auto-flow:
        dense lets the remaining tiles pack around these without gaps. */
     .gallery figure.tall{grid-row:span 2;}
     .gallery figure:nth-child(7){grid-column:span 2;}
@@ -504,7 +504,7 @@
      shot) open full-width; from the third photo on, the sequence repeats
      "1 big + 2 secondary" in groups of three (nth-child(3n) is always the
      big one) — full-width features alternating with a paired half-width
-     row. Same 14 photos/order, purely position-based so it never reorders
+     row. Position-based pattern (not tied to a fixed count), so appended photos keep flowing correctly
      or leaves gaps. Captions are shown only on the full-width feature
      photos, kept off the small secondary pair so the grid stays calm
      instead of busy. */
@@ -996,9 +996,25 @@
         <img src="images/bagno-legno-3.jpg" alt="Salle de bain avec vasque, miroir et sèche-cheveux">
         <figcaption>La salle de bain, avec vasque</figcaption>
       </figure>
+      <figure onclick="openLightbox('images/allestimento-romantico-camera.jpg','Décoration romantique en chambre — service extra sur demande.')">
+        <img src="images/allestimento-romantico-camera.jpg" alt="Chambre avec ballons en forme de cœur, pétales de rose sur le lit et décorations romantiques">
+        <figcaption>Décoration romantique en chambre — service extra sur demande</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/allestimento-romantico-veranda-giorno.jpg','Décoration romantique sur la véranda — service extra sur demande.')">
+        <img src="images/allestimento-romantico-veranda-giorno.jpg" alt="Véranda avec jacuzzi, ballons en forme de cœur et pétales de rose, mise en scène romantique">
+        <figcaption>Décoration romantique sur la véranda — service extra sur demande</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/allestimento-romantico-veranda-sera.jpg','Ambiance romantique en soirée sur la véranda — service extra sur demande.')">
+        <img src="images/allestimento-romantico-veranda-sera.jpg" alt="Véranda avec jacuzzi, ballons en forme de cœur et guirlandes lumineuses, mise en scène romantique en soirée">
+        <figcaption>Ambiance romantique en soirée sur la véranda — service extra sur demande</figcaption>
+      </figure>
       <figure onclick="openLightbox('images/esterno-casa-lobelie.jpg','Extérieur de Casa Lobelie')">
         <img src="images/esterno-casa-lobelie.jpg" alt="Extérieur de Casa Lobelie à Rome">
         <figcaption>Extérieur de Casa Lobelie</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/ingresso-casa-lobelie.jpg','La porte d\'entrée de Casa Lobelie.')">
+        <img src="images/ingresso-casa-lobelie.jpg" alt="Porte d'entrée de Casa Lobelie, avec lanterne et auvent en terre cuite">
+        <figcaption>La porte d'entrée</figcaption>
       </figure>
       <figure onclick="openLightbox('images/acquedotto-alessandrino.jpg','Un tron\u00e7on de l\'ancien aqueduc romain pr\u00e8s de Casa Lobelie.')">
         <img src="images/acquedotto-alessandrino.jpg" alt="Acquedotto Alessandrino pr\u00e8s de Casa Lobelie, Rome">
