@@ -115,8 +115,11 @@
   .terms ul{margin:0;padding-left:17px;}
   .terms li{padding:2px 0;}
   .terms li::marker{color:var(--gold);}
-  .terms .ask{margin-top:12px;color:var(--text);font-weight:600;}
-  .terms .ask a{color:var(--amber);text-underline-offset:3px;white-space:nowrap;}
+  .ask{margin-top:16px;padding-top:16px;border-top:1px solid var(--hair);}
+  .ask p{font-size:.95rem;font-weight:600;line-height:1.45;}
+  .wa{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin-top:10px;padding:10px 14px;border:1.5px solid rgba(226,185,116,.6);border-radius:26px;color:var(--gold);font-size:.95rem;font-weight:700;line-height:1.25;text-align:center;text-decoration:none;transition:background .2s;}
+  .wa:hover{background:rgba(226,185,116,.12);}
+  .wa svg{flex-shrink:0;width:19px;height:19px;stroke:var(--gold);stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round;}
   .buy{margin-top:18px;}
   .soon{text-wrap:balance;margin-top:10px;padding:9px 14px;border-radius:12px;background:rgba(226,185,116,.13);text-align:center;font-size:.88rem;font-weight:700;}
   .soon[hidden]{display:none;}
@@ -494,12 +497,16 @@
         <h3>Condizioni del voucher</h3>
         <ul>
           <li>Una notte per due persone, con data da concordare dopo l’acquisto secondo disponibilità.</li>
-          <li>Valido 6 mesi dall’acquisto, da domenica a giovedì, esclusi festivi e prefestivi.</li>
+          <li>Valido 6 mesi dall’acquisto.</li>
           <li>Rimborso totale entro 14 giorni dall’acquisto, se la data non è ancora fissata. Poi nessun rimborso né cambio data.</li>
           <li>Unico costo a parte: la tassa di soggiorno.</li>
           <li>Restano validi i diritti del consumatore previsti dalla legge.</li>
         </ul>
-        <p class="ask">Vuoi conoscere prima le date libere? <a href="https://wa.me/393335638730?text=Buongiorno%2C%20vorrei%20conoscere%20le%20date%20disponibili%20per%20il%20voucher%20Fuga%20Romantica." target="_blank" rel="noopener">Scrivici su WhatsApp</a></p>
+      </div>
+
+      <div class="ask">
+        <p>Prima dell’acquisto puoi chiedere la disponibilità delle date su WhatsApp.</p>
+        <a class="wa" href="https://wa.me/393335638730?text=Buongiorno%2C%20prima%20di%20acquistare%20vorrei%20conoscere%20le%20date%20disponibili%20per%20il%20voucher%20Fuga%20Romantica." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.2 18.8z"/></svg>Chiedi disponibilità su WhatsApp</a>
       </div>
 
       <div class="buy">
