@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voucher Fuga Romantica — Casa Lobelie</title>
+<meta name="description" content="Pagina di conferma del voucher Fuga Romantica di Casa Lobelie.">
+<link rel="canonical" href="https://casalobelie.it/fuga-romantica/grazie/">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#190b0a">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Casa Lobelie">
+<meta property="og:title" content="Voucher Fuga Romantica — Casa Lobelie">
+<meta property="og:description" content="Pagina di conferma del voucher Fuga Romantica di Casa Lobelie.">
+<meta property="og:url" content="https://casalobelie.it/fuga-romantica/grazie/">
+<meta property="og:image" content="https://casalobelie.it/fuga-romantica/img/anteprima-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" href="/fuga-romantica/font/fraunces.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fuga-romantica/font/manrope.woff2" crossorigin>
+<style>
+  /* Direzione artistica "sera": cacao, bordeaux, ambra. Stili e font locali a questa pagina. */
+  @font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fuga-romantica/font/fraunces.woff2) format('woff2');}
+  @font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(/fuga-romantica/font/fraunces-italic.woff2) format('woff2');}
+  @font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(/fuga-romantica/font/manrope.woff2) format('woff2');}
+  :root{--night:#190b0a;--cacao:#261210;--wine:#571826;--wine-deep:#300d15;--text:#fbeedd;--soft:#dcc3ae;--gold:#e2b974;--amber:#f5b04c;--hair:rgba(226,185,116,.28);--serif:'Fraunces',Georgia,'Times New Roman',serif;--sans:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;}
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--night);}
+  body{margin:0;font-family:var(--sans);font-weight:500;color:var(--text);background:var(--night);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  img{max-width:100%;display:block;}
+  a{color:inherit;}
+  h1,h2{font-family:var(--serif);font-optical-sizing:auto;font-weight:500;line-height:1.06;margin:0;letter-spacing:-.02em;text-wrap:balance;}
+  p{margin:0;}
+  .wrap{position:relative;max-width:1180px;margin:0 auto;padding:0 20px;}
+  .brand{font-family:var(--serif);font-size:1.3rem;font-weight:500;line-height:1;color:var(--text);}
+  .brand span{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:7px;font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;color:var(--gold);}
+  .brand span::before,.brand span::after{content:"";width:20px;height:1px;background:var(--gold);opacity:.75;}
+  .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:16px 22px;border-radius:32px;font-family:var(--sans);font-weight:800;font-size:1.06rem;letter-spacing:.03em;line-height:1.2;text-align:center;text-decoration:none;color:#2b0d0a;background:linear-gradient(180deg,#ffcb74 0%,#f3a63d 100%);border:0;box-shadow:0 0 0 1px rgba(255,222,160,.5) inset,0 10px 34px -6px rgba(245,160,60,.55);cursor:pointer;transition:filter .25s ease,transform .25s ease;}
+  .btn:hover{filter:brightness(1.07);transform:translateY(-1px);}
+  a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  /* Luci sfocate: solo grafica di sfondo, mai sopra le fotografie */
+  .glow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 70px,#000 calc(100% - 70px),transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 70px,#000 calc(100% - 70px),transparent 100%);}
+  .glow g{animation:breathe 9s ease-in-out infinite alternate;}
+  .glow g:nth-of-type(2){animation-duration:13s;animation-delay:-5s;}
+  .glow g:nth-of-type(3){animation-duration:11s;animation-delay:-8s;}
+  @keyframes breathe{from{opacity:.55;}to{opacity:1;}}
+  footer{position:relative;background:#120706;color:#c9ad99;padding:34px 0 28px;font-size:.88rem;}
+  footer a{color:#e3cdb9;text-underline-offset:3px;}
+  footer a:hover{color:#fff;}
+  .ft-brand{font-family:var(--serif);font-weight:500;font-size:1.5rem;line-height:1.05;color:var(--text);margin-bottom:10px;}
+  .ft-cin{margin-top:2px;font-size:.8rem;}
+  .ft-links{margin-top:16px;padding-top:14px;border-top:1px solid rgba(226,185,116,.16);font-size:.84rem;line-height:1.9;}
+  /* Banner cookie: stessi testi e opzioni, colori della pagina */
+  body .cl-cookie-banner,body .cl-cookie-prefs{--cream:#2a1512;--cream-deep:#43231c;--line:#6b4436;--ink:#fbeedd;--ink-soft:#dcc3ae;--terracotta:#7a2a33;--terracotta-deep:#93353f;--gold:#e2b974;--radius:18px;}
+  body .cl-cookie-prefs__box{background:#2a1512;}
+  body .cl-cookie-prefs__title{font-family:var(--serif);font-weight:500;}
+  body .cl-cookie-footer-link{margin-top:4px;}
+  body .cl-cookie-footer-link a{color:#e3cdb9;}
+  @media (max-width:699px){
+    body .cl-cookie-banner{padding:9px 12px calc(9px + env(safe-area-inset-bottom));}
+    body .cl-cookie-banner__inner{gap:7px;}
+    body .cl-cookie-banner__text{flex:1 1 100%;font-size:.72rem;line-height:1.36;}
+    body .cl-cookie-banner__actions{display:grid;grid-template-columns:1.25fr .9fr 1.1fr;gap:6px;width:100%;}
+    body .cl-cookie-btn{font-size:.74rem;padding:8px 6px;line-height:1.1;white-space:nowrap;min-height:36px;}
+  }
+  @media (max-width:360px){body .cl-cookie-banner__text{font-size:.7rem;}body .cl-cookie-btn{font-size:.7rem;padding:8px 4px;}}
+  @media (min-width:700px){.wrap{padding:0 40px;}.brand{font-size:1.6rem;}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;animation:none!important;}}
+
+  body{background:#120706;}
+  main{position:relative;overflow:hidden;min-height:72vh;display:flex;flex-direction:column;text-align:center;background:linear-gradient(180deg,var(--night) 0%,var(--wine-deep) 55%,#120706 100%);padding-bottom:56px;}
+  main .brand{position:relative;padding:22px 0 6px;}
+  .string{position:relative;display:block;width:100%;height:96px;}
+  main .wrap{max-width:640px;margin-top:28px;}
+  h1{font-size:clamp(2.2rem,9vw,3.6rem);}
+  main p{margin-top:18px;color:var(--soft);font-size:1.06rem;}
+  main .btn{margin:28px auto 0;max-width:440px;font-size:clamp(.86rem,3.9vw,1.06rem);padding-left:14px;padding-right:14px;}
+  .test{font-weight:700;color:var(--text)!important;}
+  [hidden]{display:none!important;}
+</style>
+<script>
+/* Legge l'ID della sessione Stripe dal ritorno dopo il pagamento e lo toglie dall'indirizzo
+   PRIMA che partano Google Analytics e Meta Pixel. Deve restare sopra i loro script. */
+(function(){
+  var q = new URLSearchParams(location.search), id = q.get('session_id') || '', ok = /^cs_(live|test)_[A-Za-z0-9]{10,}$/;
+  try { if (ok.test(id)) sessionStorage.setItem('cl_voucher_session', id); else id = sessionStorage.getItem('cl_voucher_session') || ''; } catch(e){}
+  window.clVoucherSession = ok.test(id) ? id : '';
+  if (q.has('session_id')) { q.delete('session_id'); var s = q.toString(); history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1PVZ9RM2ME"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { 'analytics_storage': 'denied' });
+  gtag('js', new Date());
+  gtag('config', 'G-1PVZ9RM2ME', { send_page_view: false });
+</script>
+<!-- GA4 event: click_prenota (site-wide, delegated) -->
+<script>
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a[href*="/prenota/"], a[href*="/book/"], a[href*="/reservar/"], a[href*="/reserver/"]');
+    if (!link) return;
+    gtag('event', 'click_prenota', {
+      link_url: link.getAttribute('href'),
+      link_text: (link.textContent || '').trim(),
+      page_path: window.location.pathname
+    });
+  }, true);
+</script>
+<style id="clCookieStyles">
+  .cl-cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:200;background:var(--cream,#fbf3e6);border-top:1px solid var(--line,#ecdcc4);box-shadow:0 -8px 30px -12px rgba(58,32,20,.25);padding:18px 24px;}
+  .cl-cookie-banner[hidden]{display:none;}
+  .cl-cookie-banner__inner{max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;justify-content:space-between;}
+  .cl-cookie-banner__text{margin:0;font-size:.9rem;color:var(--ink,#3a2a20);line-height:1.5;flex:1 1 380px;}
+  .cl-cookie-banner__actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+  .cl-cookie-btn{font-family:inherit;font-size:.85rem;font-weight:700;border-radius:30px;padding:10px 20px;cursor:pointer;border:1.5px solid transparent;transition:all .2s ease;white-space:nowrap;}
+  .cl-cookie-btn--primary{background:var(--terracotta,#0d4a78);color:#fff;}
+  .cl-cookie-btn--primary:hover{background:var(--terracotta-deep,#08395d);}
+  .cl-cookie-btn--ghost{background:transparent;color:var(--ink,#3a2a20);border-color:var(--line,#ecdcc4);}
+  .cl-cookie-btn--ghost:hover{background:var(--cream-deep,#f3e6d2);}
+  .cl-cookie-prefs{position:fixed;inset:0;z-index:210;}
+  .cl-cookie-prefs[hidden]{display:none;}
+  .cl-cookie-prefs__overlay{position:absolute;inset:0;background:rgba(20,12,8,.5);}
+  .cl-cookie-prefs__box{position:relative;max-width:480px;margin:8vh auto 0;background:#fff;border-radius:var(--radius,18px);padding:28px 26px;box-shadow:0 30px 70px rgba(0,0,0,.3);max-height:82vh;overflow:auto;}
+  .cl-cookie-prefs__title{margin:0 0 10px;font-family:'Fraunces',serif;font-size:1.3rem;color:var(--ink,#3a2a20);}
+  .cl-cookie-prefs__body{margin:0 0 20px;font-size:.88rem;color:var(--ink-soft,#6b5c4d);line-height:1.5;}
+  .cl-cookie-prefs__row{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line,#ecdcc4);}
+  .cl-cookie-prefs__row-text{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--ink,#3a2a20);}
+  .cl-cookie-prefs__row-text span{color:var(--ink-soft,#6b5c4d);font-size:.8rem;font-weight:400;}
+  .cl-cookie-tag{font-size:.72rem;font-weight:700;color:var(--ink-soft,#6b5c4d);background:var(--cream-deep,#f3e6d2);padding:4px 10px;border-radius:20px;white-space:nowrap;height:fit-content;}
+  .cl-cookie-switch{position:relative;display:inline-block;width:44px;height:26px;flex-shrink:0;}
+  .cl-cookie-switch input{opacity:0;width:0;height:0;}
+  .cl-cookie-switch__slider{position:absolute;cursor:pointer;inset:0;background:var(--line,#ecdcc4);border-radius:30px;transition:.2s;}
+  .cl-cookie-switch__slider::before{content:"";position:absolute;height:20px;width:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s;}
+  .cl-cookie-switch input:checked + .cl-cookie-switch__slider{background:var(--terracotta,#0d4a78);}
+  .cl-cookie-switch input:checked + .cl-cookie-switch__slider::before{transform:translateX(18px);}
+  .cl-cookie-switch input:focus-visible + .cl-cookie-switch__slider{outline:2px solid var(--gold,#a37830);outline-offset:2px;}
+  .cl-cookie-prefs__actions{margin-top:20px;display:flex;justify-content:flex-end;}
+  body.cl-has-banner .sticky-book{display:none!important;}
+  .cl-cookie-footer-link{display:block;margin-top:10px;}
+  .cl-cookie-footer-link a{color:#c9bcae;text-decoration:underline;font-size:.8rem;background:none;border:none;padding:0;cursor:pointer;font-family:inherit;}
+  @media (max-width:560px){
+    .cl-cookie-banner{padding:16px;}
+    .cl-cookie-banner__actions{width:100%;justify-content:stretch;}
+    .cl-cookie-btn{flex:1;text-align:center;}
+    .cl-cookie-prefs__box{margin:0;max-height:100vh;border-radius:0;height:100%;}
+  }
+</style>
+<script id="clCookieConsentScript">
+(function(){
+  var CONSENT_KEY = 'cl_cookie_consent';
+  var PIXEL_ID = '28376685878607339';
+
+  function getConsent(){
+    try {
+      var raw = localStorage.getItem(CONSENT_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch(e){ return null; }
+  }
+  function setConsent(marketing, analytics){
+    try { localStorage.setItem(CONSENT_KEY, JSON.stringify({ marketing: !!marketing, analytics: !!analytics, ts: Date.now() })); } catch(e){}
+  }
+
+  function loadMetaPixel(){
+    if (window._clPixelLoaded) return;
+    window._clPixelLoaded = true;
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+
+  function hasMarketingConsent(){
+    var c = getConsent();
+    return !!(c && c.marketing === true);
+  }
+
+  function hasAnalyticsConsent(){
+    var c = getConsent();
+    return !!(c && c.analytics === true);
+  }
+
+  var clAnalyticsPageViewSent = false;
+  function sendAnalyticsPageViewOnce(){
+    if (clAnalyticsPageViewSent) return;
+    clAnalyticsPageViewSent = true;
+    if (window.gtag) {
+      gtag('event', 'page_view', {
+        page_location: window.location.href,
+        page_path: window.location.pathname,
+        page_title: document.title
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function(){
+    var banner = document.getElementById('clCookieBanner');
+    var prefs = document.getElementById('clCookiePrefs');
+    var toggle = document.getElementById('clCookieMarketingToggle');
+    var analyticsToggle = document.getElementById('clCookieAnalyticsToggle');
+
+    function showBanner(){ if (banner) { banner.hidden = false; document.body.classList.add('cl-has-banner'); } }
+    function hideBanner(){ if (banner) { banner.hidden = true; document.body.classList.remove('cl-has-banner'); } }
+    function showPrefs(){
+      if (toggle) toggle.checked = hasMarketingConsent();
+      if (analyticsToggle) analyticsToggle.checked = hasAnalyticsConsent();
+      if (prefs) prefs.hidden = false;
+    }
+    function hidePrefs(){ if (prefs) prefs.hidden = true; }
+
+    var consent = getConsent();
+    if (consent && consent.marketing === true) {
+      loadMetaPixel();
+    } else if (!consent) {
+      showBanner();
+    }
+    if (consent && consent.analytics === true && window.gtag) {
+      gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      sendAnalyticsPageViewOnce();
+    }
+
+    var btnAccept = document.getElementById('clCookieAccept');
+    var btnReject = document.getElementById('clCookieReject');
+    var btnManage = document.getElementById('clCookieManage');
+    var btnSave = document.getElementById('clCookieSavePrefs');
+    var overlay = document.getElementById('clCookiePrefsOverlay');
+    var reopen = document.getElementById('clCookiePrefsReopen');
+
+    if (btnAccept) btnAccept.addEventListener('click', function(){
+      setConsent(true, true);
+      hideBanner();
+      hidePrefs();
+      loadMetaPixel();
+      if (window.gtag) gtag('consent', 'update', { 'analytics_storage': 'granted' });
+      sendAnalyticsPageViewOnce();
+    });
+    if (btnReject) btnReject.addEventListener('click', function(){
+      setConsent(false, false);
+      hideBanner();
+      hidePrefs();
+      if (window.gtag) gtag('consent', 'update', { 'analytics_storage': 'denied' });
+    });
+    if (btnManage) btnManage.addEventListener('click', function(){ showPrefs(); });
+    if (btnSave) btnSave.addEventListener('click', function(){
+      var marketing = !!(toggle && toggle.checked);
+      var analytics = !!(analyticsToggle && analyticsToggle.checked);
+      setConsent(marketing, analytics);
+      hidePrefs();
+      hideBanner();
+      if (marketing) loadMetaPixel();
+      if (window.gtag) gtag('consent', 'update', { 'analytics_storage': analytics ? 'granted' : 'denied' });
+      if (analytics) sendAnalyticsPageViewOnce();
+    });
+    if (overlay) overlay.addEventListener('click', function(){ hidePrefs(); });
+    if (reopen) reopen.addEventListener('click', function(e){
+      e.preventDefault();
+      showBanner();
+      showPrefs();
+    });
+  });
+
+  // Meta Pixel event: InitiateCheckout on booking CTAs (Prenota/Book/Reservar/Réserver),
+  // including the buttons that lead to the Smoobu booking engine. Fires only with marketing consent.
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a[href*="/prenota/"], a[href*="/book/"], a[href*="/reservar/"], a[href*="/reserver/"]');
+    if (!link) return;
+    if (window.fbq && hasMarketingConsent()) {
+      fbq('track', 'InitiateCheckout');
+    }
+  }, true);
+
+  // Meta Pixel event: Contact on WhatsApp links. Fires only with marketing consent.
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a[href*="wa.me"]');
+    if (!link) return;
+    if (window.fbq && hasMarketingConsent()) {
+      fbq('track', 'Contact');
+    }
+  }, true);
+})();
+</script>
+</head>
+<body>
+<div id="clCookieBanner" class="cl-cookie-banner" role="dialog" aria-live="polite" aria-label="Banner cookie" hidden>
+  <div class="cl-cookie-banner__inner">
+    <p class="cl-cookie-banner__text">Utilizziamo cookie tecnici necessari al funzionamento del sito. Con il vostro consenso, utilizziamo anche cookie di analisi (Google Analytics) e di marketing (Meta Pixel) per migliorare il sito e le nostre campagne pubblicitarie.</p>
+    <div class="cl-cookie-banner__actions">
+      <button type="button" id="clCookieManage" class="cl-cookie-btn cl-cookie-btn--ghost">Gestisci preferenze</button>
+      <button type="button" id="clCookieReject" class="cl-cookie-btn cl-cookie-btn--ghost">Rifiuta</button>
+      <button type="button" id="clCookieAccept" class="cl-cookie-btn cl-cookie-btn--primary">Accetta tutto</button>
+    </div>
+  </div>
+</div>
+<div id="clCookiePrefs" class="cl-cookie-prefs" role="dialog" aria-modal="true" aria-label="Preferenze cookie" hidden>
+  <div class="cl-cookie-prefs__overlay" id="clCookiePrefsOverlay"></div>
+  <div class="cl-cookie-prefs__box">
+    <h2 class="cl-cookie-prefs__title">Preferenze cookie</h2>
+    <p class="cl-cookie-prefs__body">Potete scegliere quali cookie attivare. I cookie tecnici sono sempre attivi perché necessari al funzionamento del sito.</p>
+    <div class="cl-cookie-prefs__row">
+      <div class="cl-cookie-prefs__row-text">
+        <strong>Cookie di analisi (Google Analytics)</strong>
+        <span>Usati in forma aggregata per capire come viene utilizzato il sito e migliorarne il funzionamento.</span>
+      </div>
+      <label class="cl-cookie-switch">
+        <input type="checkbox" id="clCookieAnalyticsToggle">
+        <span class="cl-cookie-switch__slider" aria-hidden="true"></span>
+      </label>
+    </div>
+    <div class="cl-cookie-prefs__row">
+      <div class="cl-cookie-prefs__row-text">
+        <strong>Cookie di marketing (Meta Pixel)</strong>
+        <span>Usati per misurare e migliorare l'efficacia delle nostre campagne pubblicitarie su Meta (Facebook e Instagram).</span>
+      </div>
+      <label class="cl-cookie-switch">
+        <input type="checkbox" id="clCookieMarketingToggle">
+        <span class="cl-cookie-switch__slider" aria-hidden="true"></span>
+      </label>
+    </div>
+    <div class="cl-cookie-prefs__row">
+      <div class="cl-cookie-prefs__row-text">
+        <strong>Cookie tecnici</strong>
+        <span>Necessari al funzionamento del sito. Non possono essere disattivati.</span>
+      </div>
+      <span class="cl-cookie-tag">Sempre attivi</span>
+    </div>
+    <div class="cl-cookie-prefs__actions">
+      <button type="button" id="clCookieSavePrefs" class="cl-cookie-btn cl-cookie-btn--primary">Salva preferenze</button>
+    </div>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="ba"><stop offset="0" stop-color="#f0a040" stop-opacity=".62"/><stop offset=".62" stop-color="#f0a040" stop-opacity=".5"/><stop offset=".84" stop-color="#f0a040" stop-opacity=".42"/><stop offset="1" stop-color="#f0a040" stop-opacity="0"/></radialGradient><radialGradient id="bg"><stop offset="0" stop-color="#ffd083" stop-opacity=".62"/><stop offset=".62" stop-color="#ffd083" stop-opacity=".5"/><stop offset=".84" stop-color="#ffd083" stop-opacity=".42"/><stop offset="1" stop-color="#ffd083" stop-opacity="0"/></radialGradient><radialGradient id="br"><stop offset="0" stop-color="#c9503a" stop-opacity=".62"/><stop offset=".62" stop-color="#c9503a" stop-opacity=".5"/><stop offset=".84" stop-color="#c9503a" stop-opacity=".42"/><stop offset="1" stop-color="#c9503a" stop-opacity="0"/></radialGradient><radialGradient id="hl"><stop offset="0" stop-color="#ffc766" stop-opacity=".75"/><stop offset=".25" stop-color="#ffae45" stop-opacity=".32"/><stop offset="1" stop-color="#ff9a30" stop-opacity="0"/></radialGradient></defs></svg>
+<main>
+  <svg class="glow" aria-hidden="true"><g><circle cx="94.1%" cy="46.6%" r="23" fill="url(#br)" opacity="0.26"/><circle cx="101.8%" cy="99.6%" r="25" fill="url(#ba)" opacity="0.29"/><circle cx="46.9%" cy="98.0%" r="3" fill="url(#bg)" opacity="0.70"/><circle cx="100.5%" cy="77.0%" r="5" fill="url(#ba)" opacity="0.61"/><circle cx="5.7%" cy="20.9%" r="12" fill="url(#br)" opacity="0.30"/><circle cx="20.1%" cy="91.5%" r="13" fill="url(#ba)" opacity="0.31"/><circle cx="70.9%" cy="96.3%" r="7" fill="url(#bg)" opacity="0.64"/><circle cx="96.2%" cy="3.0%" r="3" fill="url(#br)" opacity="0.71"/><circle cx="30.3%" cy="8.8%" r="9" fill="url(#br)" opacity="0.50"/><circle cx="20.8%" cy="92.1%" r="4" fill="url(#ba)" opacity="0.59"/><circle cx="100.3%" cy="11.5%" r="6" fill="url(#bg)" opacity="0.71"/><circle cx="92.2%" cy="8.7%" r="55" fill="url(#br)" opacity="0.14"/><circle cx="-0.4%" cy="50.5%" r="5" fill="url(#bg)" opacity="0.62"/><circle cx="96.4%" cy="49.3%" r="38" fill="url(#bg)" opacity="0.15"/><circle cx="60.9%" cy="2.8%" r="49" fill="url(#ba)" opacity="0.17"/><circle cx="94.2%" cy="12.9%" r="12" fill="url(#ba)" opacity="0.26"/><circle cx="11.8%" cy="8.8%" r="6" fill="url(#ba)" opacity="0.83"/><circle cx="101.0%" cy="92.7%" r="3" fill="url(#br)" opacity="0.83"/><circle cx="93.9%" cy="60.5%" r="8" fill="url(#ba)" opacity="0.58"/><circle cx="101.0%" cy="90.3%" r="5" fill="url(#bg)" opacity="0.83"/><circle cx="65.4%" cy="1.1%" r="5" fill="url(#br)" opacity="0.59"/><circle cx="94.7%" cy="66.4%" r="12" fill="url(#ba)" opacity="0.40"/><circle cx="2.7%" cy="9.8%" r="28" fill="url(#ba)" opacity="0.25"/><circle cx="23.9%" cy="98.0%" r="59" fill="url(#ba)" opacity="0.12"/></g><g><circle cx="70.1%" cy="4.2%" r="61" fill="url(#ba)" opacity="0.20"/><circle cx="51.3%" cy="3.0%" r="14" fill="url(#bg)" opacity="0.24"/><circle cx="-0.4%" cy="41.0%" r="39" fill="url(#ba)" opacity="0.20"/><circle cx="-2.0%" cy="86.4%" r="51" fill="url(#ba)" opacity="0.24"/><circle cx="6.2%" cy="4.7%" r="6" fill="url(#br)" opacity="0.55"/><circle cx="4.3%" cy="17.6%" r="6" fill="url(#bg)" opacity="0.50"/><circle cx="31.2%" cy="99.9%" r="6" fill="url(#ba)" opacity="0.74"/><circle cx="6.3%" cy="63.9%" r="59" fill="url(#br)" opacity="0.21"/><circle cx="24.6%" cy="1.1%" r="7" fill="url(#ba)" opacity="0.53"/><circle cx="72.0%" cy="95.0%" r="4" fill="url(#bg)" opacity="0.63"/><circle cx="97.7%" cy="68.4%" r="6" fill="url(#ba)" opacity="0.52"/><circle cx="-1.3%" cy="55.0%" r="21" fill="url(#bg)" opacity="0.41"/><circle cx="48.7%" cy="2.8%" r="13" fill="url(#ba)" opacity="0.40"/><circle cx="67.8%" cy="95.5%" r="52" fill="url(#ba)" opacity="0.16"/><circle cx="4.9%" cy="53.9%" r="9" fill="url(#bg)" opacity="0.82"/><circle cx="-0.8%" cy="28.4%" r="16" fill="url(#br)" opacity="0.33"/><circle cx="81.1%" cy="9.6%" r="18" fill="url(#bg)" opacity="0.41"/><circle cx="6.1%" cy="9.7%" r="6" fill="url(#ba)" opacity="0.59"/><circle cx="50.4%" cy="98.3%" r="17" fill="url(#ba)" opacity="0.43"/><circle cx="38.5%" cy="100.0%" r="25" fill="url(#ba)" opacity="0.40"/><circle cx="98.6%" cy="56.8%" r="53" fill="url(#ba)" opacity="0.22"/><circle cx="69.2%" cy="5.3%" r="5" fill="url(#bg)" opacity="0.68"/><circle cx="19.2%" cy="5.2%" r="14" fill="url(#br)" opacity="0.32"/></g><g><circle cx="4.6%" cy="3.6%" r="52" fill="url(#bg)" opacity="0.21"/><circle cx="38.2%" cy="95.8%" r="12" fill="url(#ba)" opacity="0.27"/><circle cx="4.2%" cy="79.7%" r="6" fill="url(#ba)" opacity="0.63"/><circle cx="8.4%" cy="98.9%" r="5" fill="url(#bg)" opacity="0.76"/><circle cx="5.2%" cy="22.8%" r="27" fill="url(#bg)" opacity="0.36"/><circle cx="52.3%" cy="94.7%" r="29" fill="url(#bg)" opacity="0.33"/><circle cx="80.5%" cy="91.5%" r="7" fill="url(#br)" opacity="0.81"/><circle cx="95.2%" cy="69.4%" r="6" fill="url(#ba)" opacity="0.67"/><circle cx="94.8%" cy="49.8%" r="5" fill="url(#br)" opacity="0.55"/><circle cx="94.3%" cy="83.1%" r="6" fill="url(#br)" opacity="0.72"/><circle cx="1.8%" cy="22.6%" r="22" fill="url(#ba)" opacity="0.44"/><circle cx="91.6%" cy="98.0%" r="50" fill="url(#bg)" opacity="0.21"/><circle cx="93.3%" cy="47.1%" r="59" fill="url(#br)" opacity="0.18"/><circle cx="98.7%" cy="52.4%" r="16" fill="url(#ba)" opacity="0.34"/><circle cx="33.3%" cy="90.1%" r="60" fill="url(#ba)" opacity="0.18"/><circle cx="82.3%" cy="90.3%" r="5" fill="url(#ba)" opacity="0.82"/><circle cx="5.3%" cy="10.6%" r="6" fill="url(#br)" opacity="0.66"/><circle cx="60.5%" cy="1.3%" r="27" fill="url(#br)" opacity="0.26"/><circle cx="73.2%" cy="7.1%" r="6" fill="url(#bg)" opacity="0.45"/><circle cx="9.9%" cy="10.8%" r="6" fill="url(#ba)" opacity="0.65"/><circle cx="97.4%" cy="38.6%" r="46" fill="url(#br)" opacity="0.24"/><circle cx="5.6%" cy="90.6%" r="6" fill="url(#ba)" opacity="0.84"/><circle cx="101.8%" cy="95.3%" r="16" fill="url(#bg)" opacity="0.25"/></g></svg>
+  <div class="brand">Casa Lobelie<span>Roma</span></div>
+  <svg class="string" viewBox="0 0 1440 110" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M-30 10 Q135.0 73.0 300 16 Q500.0 80.0 700 8 Q910.0 81.0 1120 18 Q1300.0 74.0 1480 10" fill="none" stroke="#8a5a3c" stroke-width="1.2" opacity=".7"/><circle cx="11" cy="31" r="26" fill="url(#hl)"/><circle cx="11" cy="31" r="3.2" fill="#ffe3ae"/><circle cx="94" cy="47" r="26" fill="url(#hl)"/><circle cx="94" cy="47" r="3.2" fill="#ffe3ae"/><circle cx="176" cy="49" r="26" fill="url(#hl)"/><circle cx="176" cy="49" r="3.2" fill="#ffe3ae"/><circle cx="259" cy="35" r="26" fill="url(#hl)"/><circle cx="259" cy="35" r="3.2" fill="#ffe3ae"/><circle cx="340" cy="34" r="26" fill="url(#hl)"/><circle cx="340" cy="34" r="3.2" fill="#ffe3ae"/><circle cx="420" cy="49" r="26" fill="url(#hl)"/><circle cx="420" cy="49" r="3.2" fill="#ffe3ae"/><circle cx="500" cy="53" r="26" fill="url(#hl)"/><circle cx="500" cy="53" r="3.2" fill="#ffe3ae"/><circle cx="580" cy="46" r="26" fill="url(#hl)"/><circle cx="580" cy="46" r="3.2" fill="#ffe3ae"/><circle cx="660" cy="28" r="26" fill="url(#hl)"/><circle cx="660" cy="28" r="3.2" fill="#ffe3ae"/><circle cx="735" cy="26" r="26" fill="url(#hl)"/><circle cx="735" cy="26" r="3.2" fill="#ffe3ae"/><circle cx="805" cy="43" r="26" fill="url(#hl)"/><circle cx="805" cy="43" r="3.2" fill="#ffe3ae"/><circle cx="875" cy="52" r="26" fill="url(#hl)"/><circle cx="875" cy="52" r="3.2" fill="#ffe3ae"/><circle cx="945" cy="54" r="26" fill="url(#hl)"/><circle cx="945" cy="54" r="3.2" fill="#ffe3ae"/><circle cx="1015" cy="48" r="26" fill="url(#hl)"/><circle cx="1015" cy="48" r="3.2" fill="#ffe3ae"/><circle cx="1085" cy="35" r="26" fill="url(#hl)"/><circle cx="1085" cy="35" r="3.2" fill="#ffe3ae"/><circle cx="1156" cy="35" r="26" fill="url(#hl)"/><circle cx="1156" cy="35" r="3.2" fill="#ffe3ae"/><circle cx="1228" cy="48" r="26" fill="url(#hl)"/><circle cx="1228" cy="48" r="3.2" fill="#ffe3ae"/><circle cx="1300" cy="51" r="26" fill="url(#hl)"/><circle cx="1300" cy="51" r="3.2" fill="#ffe3ae"/><circle cx="1372" cy="45" r="26" fill="url(#hl)"/><circle cx="1372" cy="45" r="3.2" fill="#ffe3ae"/><circle cx="1444" cy="29" r="26" fill="url(#hl)"/><circle cx="1444" cy="29" r="3.2" fill="#ffe3ae"/></svg>
+  <div class="wrap" id="neutro">
+    <h1>Nessun acquisto da mostrare.</h1>
+    <p>Questa pagina conferma l’acquisto del voucher dopo il pagamento. Se hai già pagato e vedi questo messaggio, scrivici su WhatsApp: verifichiamo noi.</p>
+    <a class="btn" href="/fuga-romantica/">Torna all’offerta</a>
+  </div>
+  <div class="wrap" id="confermato" hidden>
+    <h1>Grazie, il voucher è tuo.</h1>
+    <p>Hai acquistato una notte romantica per due persone a Casa Lobelie.</p>
+    <p>Ora manca solo la data: scrivici su WhatsApp, indicando il nome usato per il pagamento, e la concordiamo insieme.</p>
+    <a class="btn" href="https://wa.me/393335638730?text=Buongiorno%2C%20ho%20acquistato%20il%20voucher%20Fuga%20Romantica%20e%20vorrei%20concordare%20la%20data." target="_blank" rel="noopener">CONCORDA LA DATA SU WHATSAPP</a>
+    <p class="test" id="test" hidden>Modalità di prova: nessun pagamento reale.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-brand">Casa Lobelie</div>
+    <div>Via delle Lobelie, 20 — Roma, Italia</div>
+    <div class="ft-cin">CIN: IT058091C2ODNCG79B</div>
+    <div class="ft-links">
+      © <span id="year"></span> Casa Lobelie · <a href="/termini.html">Termini e Condizioni</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="https://wa.me/393335638730?text=Buongiorno%2C%20ho%20bisogno%20di%20assistenza%20per%20il%20voucher%20Fuga%20Romantica." target="_blank" rel="noopener">WhatsApp</a>
+      <div class="cl-cookie-footer-link"><a href="#" id="clCookiePrefsReopen">Preferenze Cookie</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  function consent(k){ try { var c = JSON.parse(localStorage.getItem('cl_cookie_consent')); return !!(c && c[k] === true); } catch(e){ return false; } }
+  // Esegue fn subito e di nuovo dopo ogni scelta sul banner cookie
+  function onConsent(fn){
+    document.addEventListener('DOMContentLoaded', function(){
+      fn();
+      ['clCookieAccept','clCookieSavePrefs'].forEach(function(id){
+        var b = document.getElementById(id);
+        if (b) b.addEventListener('click', function(){ setTimeout(fn, 0); });
+      });
+    });
+  }
+  var ITEM = { item_id: 'fuga-romantica', item_name: 'Voucher Fuga Romantica', price: 99, quantity: 1 };
+  var META = { content_name: 'Voucher Fuga Romantica', content_ids: ['fuga-romantica'], content_type: 'product', value: 99, currency: 'EUR' };
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+  var id = window.clVoucherSession;
+  if (!id) return; // pagina aperta senza un pagamento: nessuna conferma e nessun evento
+  document.getElementById('neutro').hidden = true;
+  document.getElementById('confermato').hidden = false;
+  if (id.indexOf('cs_test_') === 0){ document.getElementById('test').hidden = false; return; } // prove: mai contate come vendite
+
+  // ACQUISTO COMPLETATO: un solo invio per sessione Stripe e per piattaforma, anche ricaricando la pagina
+  var mem = {};
+  function once(k, fn){
+    k = 'cl_voucher_' + k + '_' + id;
+    try { if (localStorage.getItem(k)) return; } catch(e){}
+    if (mem[k]) return;
+    mem[k] = 1; try { localStorage.setItem(k, '1'); } catch(e){}
+    fn();
+  }
+  onConsent(function(){
+    if (window.gtag && consent('analytics')) once('ga', function(){ gtag('event', 'purchase', { transaction_id: id, currency: 'EUR', value: 99, items: [ITEM] }); });
+    if (window.fbq && consent('marketing')) once('meta', function(){ fbq('track', 'Purchase', META, { eventID: id }); });
+  });
+})();
+</script>
+</body>
+</html>
